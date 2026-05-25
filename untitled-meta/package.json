@@ -1,0 +1,38 @@
+{
+  "name": "untitled-meta",
+  "version": "0.1.0",
+  "description": "Set the Untitled Protocol state in HTML and HTTP responses. Zero dependencies.",
+  "keywords": ["untitled", "protocol", "meta", "content-policy", "draft", "ephemeral", "now"],
+  "homepage": "https://untitled.now",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/untitled-now/protocol",
+    "directory": "plugins/untitled-meta"
+  },
+  "license": "MIT",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
